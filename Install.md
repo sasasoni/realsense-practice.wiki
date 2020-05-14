@@ -109,6 +109,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
 
+`$realsense-viewer`で簡単にどういう画像が取れているか確認できる
+
 ## OpenCVのインストール
 
 pipを使う
