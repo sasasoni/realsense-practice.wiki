@@ -29,6 +29,8 @@ $brew install homebrew/core/glfw3
 $brew install cmake
 ```
 
+自分の場合はWorkspaceディレクトリ内にLibralyディレクトリを作り、そこで作業をはじめました。
+
 ソースコードのClone
 
 ```
