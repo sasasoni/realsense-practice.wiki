@@ -1,12 +1,12 @@
 <!-- TOC -->
 
-- [Mac + OpenCV + Realsense + Python環境のインストール](#mac--opencv--realsense--python環境のインストール)
-    - [Realsense のインストール](#realsense-のインストール)
-        - [参考にしたサイト](#参考にしたサイト)
-        - [Note✍️](#note️)
-    - [OpenCVのインストール](#opencvのインストール)
-        - [⚠️注意！⚠️](#注意)
-- [その他参考サイト](#その他参考サイト)
+- [Mac + OpenCV + Realsense + Python環境のインストール](#mac--opencv--realsense--python%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+    - [Realsense のインストール](#realsense-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+        - [参考にしたサイト](#%E5%8F%82%E8%80%83%E3%81%AB%E3%81%97%E3%81%9F%E3%82%B5%E3%82%A4%E3%83%88)
+        - [Note✍️](#note%EF%B8%8F)
+    - [OpenCVのインストール](#opencv%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+        - [⚠️注意！⚠️](#%E6%B3%A8%E6%84%8F)
+- [その他参考サイト](#%E3%81%9D%E3%81%AE%E4%BB%96%E5%8F%82%E8%80%83%E3%82%B5%E3%82%A4%E3%83%88)
 
 <!-- /TOC -->
 
@@ -35,7 +35,13 @@ $brew install cmake
 $git clone https://github.com/IntelRealSense/librealsense.git
 ```
 
-buildディレクトリでrealsense SDKをインストールしていく
+Cloneしたディレクトリに移動
+
+```
+$cd librealsense
+```
+
+buildディレクトリを作り、そこでrealsense SDKをインストールしていく
 
 ```
 $mkdir build && cd build
